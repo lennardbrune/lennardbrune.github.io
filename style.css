@@ -792,7 +792,7 @@ html.chat-open {
 
 .side-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 64px;
 }
 
@@ -1250,8 +1250,7 @@ html.chat-open {
   }
 
   .side-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 56px 48px;
+    gap: 48px;
   }
 }
 
@@ -1284,8 +1283,19 @@ html.chat-open {
     grid-column: 1 / -1;
   }
 
+  .side-grid {
+    gap: 32px;
+  }
+
   .project-meta dt {
     flex-basis: 130px;
+  }
+}
+
+@media (max-width: 640px) {
+  .side-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
   }
 }
 
@@ -1328,10 +1338,5 @@ html.chat-open {
 
   .related {
     grid-template-columns: 1fr;
-  }
-
-  .side-grid {
-    grid-template-columns: 1fr;
-    gap: 48px;
   }
 }

@@ -353,45 +353,6 @@
       ]
     },
     {
-      "id": "hackathon",
-      "mood": "surprised",
-      "keys": [
-        "hackathon",
-        "event",
-        "club",
-        "organise",
-        "organize",
-        "organising"
-      ],
-      "text": "Together with the ZU AI Club, Lennard is organising the first hackathon at Zeppelin University: 24 hours and around 110 participants, planned for February 2027.",
-      "questions": [
-        "what is the hackathon?",
-        "tell me about the hackathon",
-        "when is the hackathon?",
-        "is he organising a hackathon?",
-        "what event is he planning?",
-        "how many people come to the hackathon?",
-        "what is the zu ai club doing?",
-        "how long is the hackathon?",
-        "when does the hackathon take place?",
-        "what is he organizing?",
-        "tell me about the zu hackathon",
-        "is there a hackathon at zeppelin university?",
-        "what is his role in the hackathon?",
-        "what's the first zu hackathon?",
-        "how many participants are there?",
-        "hackathon?",
-        "what is the ai club hackathon?",
-        "when is the event?",
-        "is the hackathon in february?",
-        "what events does he organise?",
-        "tell me about the event he organises",
-        "what is the zu ai club?",
-        "who organises the hackathon?",
-        "how big is the hackathon?"
-      ]
-    },
-    {
       "id": "leadership",
       "mood": "happy",
       "keys": [
@@ -402,9 +363,10 @@
         "responsibility",
         "manage",
         "managed",
-        "initiative"
+        "initiative",
+        "club"
       ],
-      "text": "His leadership experience comes from the ZU AI Club, where he helps organise talks and workshops with people from the industry, and from organising Zeppelin University's first hackathon.",
+      "text": "His leadership experience comes from the ZU AI Club, where he helps organise talks and workshops with people from the industry.",
       "questions": [
         "does he have leadership experience?",
         "has he ever led a team?",
@@ -425,7 +387,9 @@
         "does he take initiative?",
         "has he led a student group?",
         "what kind of responsibility has he had?",
-        "is he involved in student initiatives?"
+        "is he involved in student initiatives?",
+        "what is the zu ai club doing?",
+        "what is the zu ai club?"
       ]
     },
     {
@@ -501,50 +465,6 @@
         "how did the team divide the work?",
         "did he do the maxqda analysis?",
         "what did he personally do in the robotics research?"
-      ]
-    },
-    {
-      "id": "nightlife",
-      "mood": "happy",
-      "keys": [
-        "startup",
-        "nightlife",
-        "bars",
-        "bar",
-        "clubs",
-        "club",
-        "platform",
-        "founder",
-        "venture",
-        "going out",
-        "demo"
-      ],
-      "text": "Lennard is working on his own startup project: a platform that brings bars and clubs together with their guests. He developed the business model and the product concept and directed an AI coding agent that built a working demo app. A pilot is planned for 2027. The details are not public yet, but he is happy to show the demo in person.",
-      "questions": [
-        "what is the nightlife platform?",
-        "tell me about his startup",
-        "does lennard have a startup?",
-        "what is his startup about?",
-        "what is the nightlife project?",
-        "tell me about the bars and clubs platform",
-        "is he building an app?",
-        "what app is he building?",
-        "is he a founder?",
-        "what is his own business idea?",
-        "does he have his own company?",
-        "tell me about the nightlife app",
-        "what does the platform do?",
-        "how does the nightlife platform work?",
-        "who is it for?",
-        "is the startup public?",
-        "can i see the demo?",
-        "when does the startup launch?",
-        "startup?",
-        "nightlife?",
-        "what is he founding?",
-        "does he work on a side project for bars?",
-        "what is his entrepreneurial project?",
-        "tell me about the demo app"
       ]
     },
     {
