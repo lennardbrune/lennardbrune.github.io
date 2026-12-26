@@ -467,6 +467,10 @@ html.chat-open {
   color: var(--term-muted);
 }
 
+.term-line a {
+  text-decoration: underline;
+}
+
 .term-line.is-user {
   color: var(--term-muted);
 }
