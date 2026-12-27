@@ -122,6 +122,7 @@
       const line = addLine(cls, '');
       if (reduceMotion) {
         line.textContent = text;
+        log.scrollTop = log.scrollHeight;
         return resolve();
       }
       face.classList.add('talking');
