@@ -251,7 +251,7 @@
         "estate",
         "competitor"
       ],
-      "text": "Immovio is Lennard's main project: an AI-powered competitor monitor for residential developers. It reads developers' own project pages and turns them into unit-level prices, availability and sales progress. It already covers more than 800 projects and over 3,000 apartments, and it is still in active development.",
+      "text": "Immovio is Lennard's own software project: an AI-powered competitor monitor for residential developers. It reads developers' own project pages and turns them into unit-level prices, availability and sales progress. It already covers more than 800 projects and over 3,000 apartments. It is largely finished, and he handed it over to Phoenix Living after his internship there.",
       "questions": [
         "what is immovio?",
         "tell me about immovio",
@@ -292,7 +292,7 @@
         "problems",
         "struggle"
       ],
-      "text": "The hardest part was the gap between the data on real websites and what actually ends up in the pipeline, partly because every developer site is built differently. Images were another problem: logos and testimonial photos slipped in instead of pictures of the buildings. He is still working on the data gap.",
+      "text": "The hardest part was the gap between the data on real websites and what actually ends up in the pipeline, partly because every developer site is built differently. Images were another problem: logos and testimonial photos slipped in instead of pictures of the buildings.",
       "questions": [
         "what was the biggest challenge in building immovio?",
         "what was hard about immovio?",
