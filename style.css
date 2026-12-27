@@ -362,6 +362,16 @@ html.chat-open {
   background: var(--accent);
 }
 
+/* Mit offener Tastatur ist das Overlay kleiner als die Seite, darunter soll nichts durchscheinen */
+html:has(.chat-overlay.is-filled),
+html:has(.chat-overlay.is-filled) body {
+  background: var(--accent);
+}
+
+html:has(.chat-overlay.is-filled) body > :not(.chat-overlay) {
+  visibility: hidden;
+}
+
 .chat-overlay .paint {
   position: absolute;
   inset: 0;
@@ -610,6 +620,37 @@ html.chat-open {
   .term {
     height: 100%;
     font-size: 13px;
+  }
+}
+
+/* Handy mit offener Tastatur (Klasse setzt chat.js), gleiche Maße wie oben */
+.chat-overlay.is-low {
+  padding: 8px 16px;
+}
+
+.is-low .term-bar {
+  padding: 6px 12px;
+}
+
+.is-low .term-log {
+  padding: 10px 16px 4px;
+}
+
+.is-low .chat-face {
+  width: 36px;
+  height: 36px;
+}
+
+.is-low .term-input {
+  margin: 4px 16px 10px;
+  padding: 8px 12px;
+}
+
+/* iOS zoomt in Eingabefelder mit Schrift unter 16px hinein und schneidet dann das Fenster ab */
+@media (pointer: coarse) {
+  .term-input input {
+    font-size: 16px;
+    line-height: 1.3;
   }
 }
 

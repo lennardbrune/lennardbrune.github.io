@@ -244,7 +244,7 @@
   // Schließen läuft rückwärts.
   const canvas = overlay.querySelector('.paint');
   const POP_MS = 150, PAINT_MS = 1600;
-  let animating = false;
+  let animating = false, startY = 0;
 
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -257,8 +257,10 @@
     if (animating || !overlay.hidden) return;
     animating = true;
     const ready = API_URL ? null : loadAll();
+    startY = window.scrollY;
     document.documentElement.classList.add('chat-open');
     overlay.hidden = false;
+    fit();
 
     if (reduceMotion || !window.waterFlood) {
       overlay.classList.add('is-filled', 'is-open');
@@ -299,8 +301,12 @@
     if (animating || overlay.hidden) return;
     animating = true;
     overlay.classList.remove('is-open');
+    // iOS schiebt die Seite für die Tastatur hoch: zurück an die alte Stelle
+    input.blur();
+    const back = () => window.scrollTo({ top: startY, behavior: 'instant' });
     if (!reduceMotion && window.waterFlood) {
       await wait(250);
+      back();
       overlay.classList.remove('is-filled');
       await window.waterFlood(canvas, origin(), 'out', PAINT_MS);
       trigger.classList.remove('is-popped');
@@ -314,17 +320,23 @@
     overlay.hidden = true;
     document.documentElement.classList.remove('chat-open');
     animating = false;
-    trigger.focus();
+    back();
+    trigger.focus({ preventScroll: true });
   }
 
   // Handy-Tastatur: Overlay auf den sichtbaren Bereich verkleinern, damit die
   // Eingabezeile nicht unter der Tastatur verschwindet
+  function fit() {
+    const v = window.visualViewport;
+    // Wer selbst hineinzoomt, soll das Fenster nicht verzogen bekommen
+    if (!v || overlay.hidden || v.scale > 1.01) return;
+    overlay.style.height = v.height + 'px';
+    overlay.style.top = v.offsetTop + 'px';
+    // iOS verkleinert mit Tastatur nur den sichtbaren Bereich, max-height greift dort nicht
+    overlay.classList.toggle('is-low', v.height <= 480);
+    log.scrollTop = log.scrollHeight;
+  }
   if (window.visualViewport) {
-    const fit = () => {
-      if (overlay.hidden) return;
-      overlay.style.height = window.visualViewport.height + 'px';
-      overlay.style.top = window.visualViewport.offsetTop + 'px';
-    };
     window.visualViewport.addEventListener('resize', fit);
     window.visualViewport.addEventListener('scroll', fit);
   }
